@@ -1,0 +1,6 @@
+dataset/
+Attendance_*.csv
+__pycache__/
+*.pkl
+.venv/
+dataset/
